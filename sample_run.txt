@@ -1,0 +1,18 @@
+Name: Mithun
+Card: 300.00
+Wallet: 500.00
+Meals: 120.00
+Travel: 50.00
+Days: 5
+Start date (dd/mm/yyyy): 01/12/2026
+
+--- Office Commute & Expense Summary ---
+Name              : Mithun
+Working Days      : 5 (01/12/2026 to 05/12/2026)
+Daily Travel Cost : 50.00 (Card)
+Daily Meal Cost   : 120.00 (Wallet)
+Total Card Spend  : 250.00
+Total Wallet Spend: 600.00
+Remaining Card    : 50.00
+Remaining Wallet  : -100.00
+Shortfall Warning : Wallet cash is short by 100.00.
